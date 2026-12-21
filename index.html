@@ -106,9 +106,45 @@
             </div>
 
             <ol class="featured">
+                <li class="project project--featured" style="--c: var(--teal)">
+                    <div class="project__main">
+                        <p class="project__meta"><span class="project__num" aria-hidden="true">01</span><span>Analog · Featured</span></p>
+                        <h3 class="project__title">Discrete Transistor Theremin</h3>
+                        <p class="project__context">Microelectronic Circuits · Partner project · Fall 2026</p>
+                        <ul class="tags" aria-label="Tools">
+                            <li>BJT circuits</li><li>Colpitts oscillators</li><li>Discrete op-amp</li><li>Class-AB output</li><li>KiCad SPICE</li><li>Analog Discovery</li><li>PCB bring-up</li>
+                        </ul>
+                    </div>
+                    <div class="project__side">
+                        <p class="project__desc">
+                            A theremin you play without touching it, built entirely from discrete
+                            transistors. Two 3 MHz oscillators beat against each other to make the
+                            tone, and a hand near the antenna shifts the pitch. I built, tuned, and
+                            tested every block on my own board.
+                        </p>
+                        <dl class="stats">
+                            <div>
+                                <dt>Pitch oscillator</dt>
+                                <dd>3.117 MHz</dd>
+                                <dd class="stats__note">3.12 MHz predicted, within 0.1%</dd>
+                            </div>
+                            <div>
+                                <dt>Pitch range</dt>
+                                <dd>0–17 kHz</dd>
+                                <dd class="stats__note">2 kHz target, hand near the antenna</dd>
+                            </div>
+                        </dl>
+                        <p class="project__links">
+                            <a class="btn" href="https://github.com/glyckz/theremin" target="_blank" rel="noopener noreferrer">Repo <span class="btn__arrow" aria-hidden="true">↗</span></a>
+                            <a class="btn" href="https://raw.githubusercontent.com/glyckz/theremin/main/docs/ECE3660_Theremin_Final_Report.pdf"
+                               target="_blank" rel="noopener noreferrer">Final report (PDF) <span class="btn__arrow" aria-hidden="true">↗</span></a>
+                        </p>
+                    </div>
+                </li>
+
                 <li class="project project--featured" style="--c: var(--copper)">
                     <div class="project__main">
-                        <p class="project__meta"><span class="project__num" aria-hidden="true">01</span><span>Hardware · Featured</span></p>
+                        <p class="project__meta"><span class="project__num" aria-hidden="true">02</span><span>Hardware · Featured</span></p>
                         <h3 class="project__title">Boost Converter PCB</h3>
                         <p class="project__context">Applied Circuits · Team project · Fall 2025</p>
                         <ul class="tags" aria-label="Tools">
@@ -143,7 +179,7 @@
 
                 <li class="project project--featured" style="--c: var(--plum)">
                     <div class="project__main">
-                        <p class="project__meta"><span class="project__num" aria-hidden="true">02</span><span>Analog · Featured</span></p>
+                        <p class="project__meta"><span class="project__num" aria-hidden="true">03</span><span>Analog · Featured</span></p>
                         <h3 class="project__title">Audio Spectrum Analyzer</h3>
                         <p class="project__context">Electronics · Solo project · Spring 2026</p>
                         <ul class="tags" aria-label="Tools">
@@ -177,9 +213,9 @@
                 </li>
             </ol>
 
-            <ol class="grid" start="3">
+            <ol class="grid" start="4">
                 <li class="project" style="--c: var(--sage)">
-                    <p class="project__meta"><span class="project__num" aria-hidden="true">03</span><span>Embedded</span></p>
+                    <p class="project__meta"><span class="project__num" aria-hidden="true">04</span><span>Embedded</span></p>
                     <h3 class="project__title">Embedded Music Player</h3>
                     <p class="project__context">Embedded Systems · Partner project · Spring 2026</p>
                     <ul class="tags" aria-label="Tools">
@@ -198,7 +234,7 @@
                 </li>
 
                 <li class="project" style="--c: var(--sky)">
-                    <p class="project__meta"><span class="project__num" aria-hidden="true">04</span><span>DSP</span></p>
+                    <p class="project__meta"><span class="project__num" aria-hidden="true">05</span><span>DSP</span></p>
                     <h3 class="project__title">BEATS</h3>
                     <p class="project__subtitle">Bandwidth Equalizer and Audio Transformer System</p>
                     <p class="project__context">Signals and Systems · Team project · Spring 2026</p>
@@ -216,7 +252,7 @@
                 </li>
 
                 <li class="project" style="--c: var(--steel)">
-                    <p class="project__meta"><span class="project__num" aria-hidden="true">05</span><span>Software</span></p>
+                    <p class="project__meta"><span class="project__num" aria-hidden="true">06</span><span>Software</span></p>
                     <h3 class="project__title">Course Review CRUD App</h3>
                     <p class="project__context">Software Development · Team project · Fall 2025</p>
                     <ul class="tags" aria-label="Tools">
@@ -232,7 +268,7 @@
                 </li>
 
                 <li class="project" style="--c: var(--teal)">
-                    <p class="project__meta"><span class="project__num" aria-hidden="true">06</span><span>Digital logic</span></p>
+                    <p class="project__meta"><span class="project__num" aria-hidden="true">07</span><span>Digital logic</span></p>
                     <h3 class="project__title">Simple CPU (VHDL)</h3>
                     <p class="project__context">Digital Logic Design · Spring 2025</p>
                     <ul class="tags" aria-label="Tools">
@@ -274,7 +310,7 @@
                 <div class="skill" style="--c: var(--copper)">
                     <h3 class="skill__title">PCB &amp; circuit design</h3>
                     <ul class="tags">
-                        <li>KiCad</li><li>KiCad SPICE</li><li>LTspice</li><li>Schematics</li><li>Op-amp circuits</li><li>Analog filters</li><li>PWM</li><li>MOSFETs</li><li>DC–DC converters</li><li>Soldering</li>
+                        <li>KiCad</li><li>KiCad SPICE</li><li>LTspice</li><li>Schematics</li><li>Op-amp circuits</li><li>BJT amplifiers</li><li>LC oscillators</li><li>Analog filters</li><li>PWM</li><li>MOSFETs</li><li>DC–DC converters</li><li>Soldering</li>
                     </ul>
                 </div>
                 <div class="skill" style="--c: var(--plum)">
